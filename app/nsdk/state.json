@@ -334,11 +334,11 @@
     },
     "buy": {
       "code": "513100",
-      "name": "纳指ETF",
-      "price": null,
-      "pct": null
+      "name": "纳指ETF国泰",
+      "price": 2.249,
+      "pct": 0.45
     },
-    "at": "2026-12-27T16:40:22.581Z"
+    "at": "2026-12-27T21:00:55.246Z"
   },
   "freeze": {
     "active": false,
