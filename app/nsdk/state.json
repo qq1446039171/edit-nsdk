@@ -325,13 +325,13 @@
       "provider": "finnhub",
       "code": "^NDX",
       "name": "纳指100（NDX）",
-      "price": 27984,
-      "pct": 0.5286,
+      "price": 27776,
+      "pct": -0.7417,
       "high1y": 31355,
       "high1yDay": "2026-10-06",
-      "_rawPrice": 680.84,
+      "_rawPrice": 675.79,
       "_rawHigh": 762.86,
-      "drawdownPct": 10.75
+      "drawdownPct": 11.41
     },
     "buy": {
       "code": "513100",
@@ -339,7 +339,7 @@
       "price": 2.208,
       "pct": -1.82
     },
-    "at": "2026-12-28T07:36:29.807Z"
+    "at": "2026-12-28T18:08:50.136Z"
   },
   "freeze": {
     "active": false,
